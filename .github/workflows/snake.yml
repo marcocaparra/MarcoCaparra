@@ -62,6 +62,7 @@ jobs:
             test ! -d "$file"
           done
           cp "$RUNNER_TEMP/snake/"{snake,snake-dark}.svg .
+          sed -i 's/viewBox="-16 -32 880 192" width="880" height="192"/viewBox="-16 -8 880 168" width="880" height="168"/' snake.svg snake-dark.svg
           query='query { user(login:"marcocaparra") { contributionsCollection { contributionCalendar { totalContributions } } } }'
           count=$(gh api graphql -f query="$query" --jq '.data.user.contributionsCollection.contributionCalendar.totalContributions')
           [[ "$count" =~ ^[0-9]+$ ]]
