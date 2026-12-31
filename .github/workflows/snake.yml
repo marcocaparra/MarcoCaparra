@@ -1,0 +1,73 @@
+name: Contribution snake
+on:
+  schedule:
+    - cron: '27 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: marcocaparra
+          github_token: ${{ github.token }}
+          outputs: |
+            dist/snake.svg
+            dist/snake-dark.svg?palette=github-dark
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: snake
+          path: dist/*.svg
+          if-no-files-found: error
+
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: snake
+          path: ${{ runner.temp }}/snake
+      - name: Update generated files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git ls-remote --exit-code origin refs/heads/output; then
+            git fetch origin refs/heads/output
+            git switch -c output FETCH_HEAD
+          else
+            test "$?" = 2
+            git switch --orphan output
+          fi
+
+          for file in snake.svg snake-dark.svg activity.svg; do
+            test ! -L "$file"
+            test ! -d "$file"
+          done
+          cp "$RUNNER_TEMP/snake/"{snake,snake-dark}.svg .
+          query='query { user(login:"marcocaparra") { contributionsCollection { contributionCalendar { totalContributions } } } }'
+          count=$(gh api graphql -f query="$query" --jq '.data.user.contributionsCollection.contributionCalendar.totalContributions')
+          [[ "$count" =~ ^[0-9]+$ ]]
+          printf '<svg xmlns="http://www.w3.org/2000/svg" width="340" height="42" viewBox="0 0 340 42"><rect width="340" height="42" rx="7" fill="#102443"/><text x="170" y="27" text-anchor="middle" font-family="sans-serif" font-size="16" fill="white">%s contribuições nos últimos 12 meses</text></svg>\n' "$count" > activity.svg
+          git add -f -- snake.svg snake-dark.svg activity.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh contribution graphics"
+            git push origin HEAD:refs/heads/output
+          fi
