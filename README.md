@@ -72,7 +72,6 @@ Circuito experimental desenvolvido no ENIAC para controlar a posição de um atu
 
 [Ver calendário de contribuições](https://github.com/marcocaparra?tab=overview) · [Explorar repositórios públicos](https://github.com/marcocaparra?tab=repositories)
 
-<!-- Após conferir os três SVGs em output, remova esta linha e a linha de fechamento do comentário.
 ![Total de contribuições nos últimos 12 meses](https://raw.githubusercontent.com/marcocaparra/MarcoCaparra/output/activity.svg)
 
 ### Animação de contribuições
@@ -81,7 +80,6 @@ Circuito experimental desenvolvido no ENIAC para controlar a posição de um atu
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcocaparra/MarcoCaparra/output/snake-dark.svg">
   <img alt="Serpente percorrendo o calendário de contribuições de Marco Caparra" src="https://raw.githubusercontent.com/marcocaparra/MarcoCaparra/output/snake.svg">
 </picture>
--->
 
 ## Contatos profissionais
 
