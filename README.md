@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./technologies.svg?v=2" width="316" alt="C, C++, Python, Arduino, STM32, PlatformIO, FreeRTOS, Node-RED, AutoCAD, Git, GitHub e Docker">
+  <img src="./profile-icons.svg" width="316" alt="C, C++, Python, Arduino, STM32, PlatformIO, FreeRTOS, Node-RED, AutoCAD, Git, GitHub e Docker">
 </p>
 
 <p align="center">
