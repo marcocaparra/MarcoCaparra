@@ -19,6 +19,6 @@
   <br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcocaparra/MarcoCaparra/output/snake-dark.svg?v=2">
-    <img width="100%" alt="Serpente percorrendo o calendário de contribuições de Marco Caparra" src="https://raw.githubusercontent.com/marcocaparra/MarcoCaparra/output/snake.svg?v=2">
+    <img width="100%" alt="Serpente percorrendo meu calendário de contribuições" src="https://raw.githubusercontent.com/marcocaparra/MarcoCaparra/output/snake.svg?v=2">
   </picture>
 </p>
