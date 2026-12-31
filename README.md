@@ -9,18 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/cplusplus/cplusplus-original.svg" width="42" height="42" alt="C++">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/python/python-original.svg" width="42" height="42" alt="Python">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/arduino/arduino-original.svg" width="42" height="42" alt="Arduino">
-  <img src="https://cdn.simpleicons.org/stmicroelectronics/03234B/39A9FF" width="42" height="42" alt="STM32">
-  <img src="https://cdn.simpleicons.org/platformio/F5822A" width="42" height="42" alt="PlatformIO">
-  <img src="https://avatars.githubusercontent.com/u/54647343?v=4" width="42" height="42" alt="FreeRTOS">
-  <br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nodered/nodered-original.svg" width="42" height="42" alt="Node-RED">
-  <img src="https://cdn.simpleicons.org/autocad/E51050" width="42" height="42" alt="AutoCAD">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/git/git-original.svg" width="42" height="42" alt="Git">
-  <img src="https://cdn.simpleicons.org/github/181717/FFFFFF" width="42" height="42" alt="GitHub">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/docker/docker-original.svg" width="42" height="42" alt="Docker">
+  <img src="./tools.svg" width="316" alt="C++, Python, Arduino, STM32, PlatformIO, FreeRTOS, Node-RED, AutoCAD, Git, GitHub e Docker">
 </p>
 
 <p align="center">
