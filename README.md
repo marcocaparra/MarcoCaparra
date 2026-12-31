@@ -1,90 +1,54 @@
-<h1 align="center">Marco Caparra</h1>
+<h1 align="center">Olá, eu sou Marco Caparra! 👋</h1>
 
 <p align="center">
-  <strong>Técnico em Mecatrônica · Sistemas Embarcados · IoT · Eletrônica Aplicada</strong>
+  <strong>Técnico em Mecatrônica | Sistemas Embarcados &amp; IoT | Eletrônica Aplicada</strong>
 </p>
 
 <p align="center">
-  Busco oportunidades em 2027 para desenvolver firmware, integrar hardware e software e testar protótipos em P&amp;D.
+  Formado em Mecatrônica pelo ENIAC, desenvolvo projetos que conectam hardware, firmware e software, com interesse em eletrônica, robótica e inovação tecnológica.
 </p>
 
-## Sobre mim
+<h2 align="center">🛠️ Tecnologias e ferramentas</h2>
 
-Sou formado em Mecatrônica pelo Centro Universitário ENIAC. Gosto de acompanhar o caminho de um sinal desde o sensor até o aplicativo. No BinGo, participei do desenvolvimento e da coordenação técnica de um sistema que conecta um totem de coleta a serviços digitais.
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/c/c-original.svg" width="29" height="29" alt="C">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/cplusplus/cplusplus-original.svg" width="29" height="29" alt="C++">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/python/python-original.svg" width="29" height="29" alt="Python">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/javascript/javascript-original.svg" width="29" height="29" alt="JavaScript">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/typescript/typescript-original.svg" width="29" height="29" alt="TypeScript">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/html5/html5-original.svg" width="29" height="29" alt="HTML">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/css3/css3-original.svg" width="29" height="29" alt="CSS">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/arduino/arduino-original.svg" width="29" height="29" alt="Arduino">
+  <img src="https://cdn.simpleicons.org/espressif/E7352C" width="29" height="29" alt="ESP32">
+  <br>
+  <img src="https://cdn.simpleicons.org/stmicroelectronics/03234B/39A9FF" width="29" height="29" alt="STM32">
+  <img src="https://cdn.simpleicons.org/platformio/F5822A" width="29" height="29" alt="PlatformIO">
+  <img src="https://avatars.githubusercontent.com/u/54647343?v=4" width="29" height="29" alt="FreeRTOS">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nodered/nodered-original.svg" width="29" height="29" alt="Node-RED">
+  <img src="https://cdn.simpleicons.org/autocad/E51050" width="29" height="29" alt="AutoCAD">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/linux/linux-original.svg" width="29" height="29" alt="Linux">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/git/git-original.svg" width="29" height="29" alt="Git">
+  <img src="https://cdn.simpleicons.org/github/181717/FFFFFF" width="29" height="29" alt="GitHub">
+  <br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/githubactions/githubactions-original.svg" width="29" height="29" alt="GitHub Actions">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/docker/docker-original.svg" width="29" height="29" alt="Docker">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/fastapi/fastapi-original.svg" width="29" height="29" alt="FastAPI">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/react/react-original.svg" width="29" height="29" alt="React">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/flutter/flutter-original.svg" width="29" height="29" alt="Flutter">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nodejs/nodejs-original.svg" width="29" height="29" alt="Node.js">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/postgresql/postgresql-original.svg" width="29" height="29" alt="PostgreSQL">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/supabase/supabase-original.svg" width="29" height="29" alt="Supabase">
+</p>
 
-Minha experiência em projetos inclui prototipagem, testes e validação. Também tenho interesse em robótica, automação e sistemas de controle.
+<p align="center">
+  <a href="https://www.linkedin.com/in/marcocaparra/"><img height="24" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0066DB?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMjEuMDYgNDguNzNoMTguMTFWMTA3SDIxLjA2em05LjA2LTI5YTEwLjUgMTAuNSAwIDExLTEwLjUgMTAuNDkgMTAuNSAxMC41IDAgMDExMC41LTEwLjQ5TTUwLjUzIDQ4LjczaDE3LjM2djhoLjI0YzIuNDItNC41OCA4LjMyLTkuNDEgMTcuMTMtOS40MUMxMDMuNiA0Ny4yOCAxMDcgNTkuMzUgMTA3IDc1djMySDg4Ljg5Vjc4LjY1YzAtNi43NS0uMTItMTUuNDQtOS40MS0xNS40NHMtMTAuODcgNy4zNi0xMC44NyAxNVYxMDdINTAuNTN6Ii8%2BPC9zdmc%2B"></a>
+  <a href="https://marcocaparra.vercel.app/"><img height="24" alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-7625EC?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
+  <a href="mailto:marcocaparra.profissional@gmail.com"><img height="24" alt="E-mail" src="https://img.shields.io/badge/E--mail-D61C32?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+</p>
 
-## Tecnologias e ferramentas
-
-![Arduino, C, C++, Python, FastAPI, Docker e Git](https://skillicons.dev/icons?i=arduino,c,cpp,py,fastapi,docker,git)
-
-**Aplicações em projetos** · Usei Arduino no controle de um servomotor, ESP32 e Node-RED na integração de chamados e Python com FastAPI na API Escolar.
-
-<details>
-<summary><strong>Conhecimentos por área</strong> · formação, estudos e prática em projetos</summary>
-
-| Área | Tecnologias e técnicas |
-| --- | --- |
-| Linguagens | C, C++, Python, JavaScript, TypeScript, SQL, HTML e CSS |
-| Embarcados e firmware | Arduino, ESP32, STM32, Orange Pi, ESP-IDF, FreeRTOS, PlatformIO e MicroPython |
-| Eletrônica e hardware | Eletrônica analógica, digital e de potência, projeto de PCB, EasyEDA, soldagem eletrônica e SMD, sensores, atuadores, instrumentação e diagnóstico de falhas |
-| IoT e comunicação | MQTT, HTTP, UART, I²C, PWM, Modbus, TCP/IP, Wi-Fi, Bluetooth e Node-RED |
-| Automação e controle | CLP (PLC), Ladder, Structured Text (ST), IHM (HMI), SCADA, PID, pneumática, robótica e CODESYS |
-| Software e integração | FastAPI, APIs REST, React, Node.js, Flutter, PostgreSQL, SQLite e Supabase |
-| DevOps e ferramentas | Git, GitHub, GitHub Actions, Docker, Linux, CI/CD, testes automatizados e Visual Studio Code |
-| CAD e prototipagem | Onshape, AutoCAD, SolidWorks, Tinkercad, modelagem e impressão 3D |
-
-</details>
-
-## Projetos em destaque
-
-### [BinGo](https://github.com/marcocaparra/BinGo) · Descarte de eletroeletrônicos
-
-O sistema transforma a coleta de resíduos em uma atividade gamificada para escolas. Integra um totem com sistemas embarcados, IoT e visão computacional a um aplicativo móvel e ao backend. O [primeiro protótipo](https://github.com/marcocaparra/PrototipoBinGo) registra as etapas iniciais do sistema embarcado.
-
-### Aciona Aula · Chamados com ESP32
-
-Dispositivos físicos com ESP32 conectam os pontos de solicitação ao sistema de chamados. O projeto usa Node-RED e um painel para acompanhar os pedidos.
-
-### ThermalPet · Controle térmico
-
-Proposta de sistema embarcado para monitorar e controlar a temperatura em aplicações veterinárias.
-
-### [Automação com servomotor](https://github.com/marcocaparra/AutomatizacaoServoMotor) · Arduino
-
-Circuito experimental desenvolvido no ENIAC para controlar a posição de um atuador com Arduino.
-
-### Software e integração
-
-- **[API Escolar DevOps](https://github.com/marcocaparra/APIEscolarDevOps)** — API REST para gerenciar alunos, cursos e matrículas com Python, FastAPI, Docker e integração contínua.
-- **[PraxUs](https://github.com/marcocaparra/PraxUsDashboard)** — Protótipo para organizar processos de cobrança, com painel em React e TypeScript e um [chatbot](https://github.com/marcocaparra/PraxUsChatbot).
-- **[ARAS](https://github.com/marcocaparra/Aras) · Agenda e Registro da Assistência Social** — Plataforma criada no Hackathon Experimenta para agendar e registrar atendimentos em unidades socioassistenciais.
-
-## Reconhecimentos e conquistas
-
-- **1º lugar** no Hackathon RPA + IA, promovido por Kafnet e Zoho Creator.
-- **2º lugar** no Innovation Fest, de ENIAC Lab e Sinc Finance.
-- **MostraTech ENIAC** — BinGo selecionado entre os 12 melhores de 122 projetos.
-- **MOSTRATEC** — Credenciamento do BinGo.
-- **Feiras científicas** — Participação na FEBRAT, FEMIC e FECEG.
-
-## Atividade no GitHub
-
-[Ver calendário de contribuições](https://github.com/marcocaparra?tab=overview) · [Explorar repositórios públicos](https://github.com/marcocaparra?tab=repositories)
-
-![Total de contribuições nos últimos 12 meses](https://raw.githubusercontent.com/marcocaparra/MarcoCaparra/output/activity.svg)
-
-### Animação de contribuições
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcocaparra/MarcoCaparra/output/snake-dark.svg">
-  <img alt="Serpente percorrendo o calendário de contribuições de Marco Caparra" src="https://raw.githubusercontent.com/marcocaparra/MarcoCaparra/output/snake.svg">
-</picture>
-
-## Contatos profissionais
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/marcocaparra/)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-153761?style=for-the-badge)](https://marcocaparra.vercel.app/)
-[![E-mail](https://img.shields.io/badge/E--mail-202B3B?style=for-the-badge)](mailto:marcocaparra.profissional@gmail.com)
-
-[github.com/marcocaparra](https://github.com/marcocaparra) · [marcocaparra.profissional@gmail.com](mailto:marcocaparra.profissional@gmail.com)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcocaparra/MarcoCaparra/output/snake-dark.svg">
+    <img width="100%" alt="Serpente percorrendo o calendário de contribuições de Marco Caparra" src="https://raw.githubusercontent.com/marcocaparra/MarcoCaparra/output/snake.svg">
+  </picture>
+</p>
