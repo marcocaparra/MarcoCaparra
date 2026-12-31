@@ -1,4 +1,4 @@
-<h1 align="center">Opa, eu sou Marco Caparra! 👋🏻</h1>
+<h1 align="center">Opa, eu sou <em>Marco Caparra</em>! 👋🏻</h1>
 
 <p align="center">
   <strong>Técnico em Mecatrônica | Sistemas Embarcados &amp; IoT | Eletrônica Aplicada</strong>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./technologies.svg" width="316" alt="C++, Python, Arduino, STM32, PlatformIO, FreeRTOS, Node-RED, AutoCAD, Git, GitHub e Docker">
+  <img src="./technologies.svg" width="316" alt="C, C++, Python, Arduino, STM32, PlatformIO, FreeRTOS, Node-RED, AutoCAD, Git, GitHub e Docker">
 </p>
 
 <p align="center">
