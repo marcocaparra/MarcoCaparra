@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./tools.svg" width="316" alt="C++, Python, Arduino, STM32, PlatformIO, FreeRTOS, Node-RED, AutoCAD, Git, GitHub e Docker">
+  <img src="./technologies.svg" width="316" alt="C++, Python, Arduino, STM32, PlatformIO, FreeRTOS, Node-RED, AutoCAD, Git, GitHub e Docker">
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
   <a href="mailto:marcocaparra.profissional@gmail.com"><img height="32" alt="E-mail" src="https://img.shields.io/badge/E--mail-D61C32?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
   <br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcocaparra/MarcoCaparra/output/snake-dark.svg">
-    <img width="100%" alt="Serpente percorrendo o calendário de contribuições de Marco Caparra" src="https://raw.githubusercontent.com/marcocaparra/MarcoCaparra/output/snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcocaparra/MarcoCaparra/output/snake-dark.svg?v=2">
+    <img width="100%" alt="Serpente percorrendo o calendário de contribuições de Marco Caparra" src="https://raw.githubusercontent.com/marcocaparra/MarcoCaparra/output/snake.svg?v=2">
   </picture>
 </p>
